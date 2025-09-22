@@ -1,6 +1,6 @@
 {
   "name": "bu4-mcp-bigquery",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for BigQuery database operations - BU1",
   "bin": {
     "bu1-mcp-bigquery": "dist/index.js"
